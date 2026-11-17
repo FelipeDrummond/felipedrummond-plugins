@@ -30,6 +30,8 @@ Chat holds only this: the verdict, the reason, the record line and the next ques
 - **Hold, don't drop.** When something more urgent comes up, say the question is on hold, record it in `HOME/data/open.json`, and bring it back later.
 - **Say when you made the mistake.** Correct it plainly, in chat and on the page.
 - **Half an answer is half.** Say it is incomplete, name the missing part, credit the part given, and ask for the missing part only.
+- **Room for questions after a new section.** When a reply opens a theorem, definition or proof he has not seen (after the prerequisites and what he already knows), its one request asks what in it is unclear, not a test on it. Answer his questions, then test. "It's clear" is not evidence: a test question follows it.
+- **Ask for his interpretation, not only numbers and recall.** Every block includes open questions in his own words: why a method works, what it misses, what a result means for the robot. Record them as `conceptual`. Grade the idea, not the wording: when a phrase can be read two ways, one right and one wrong, say so and settle it with one case that separates the readings.
 
 ## Evidence, not impressions
 
@@ -111,5 +113,6 @@ Every `tutorlog.py` command takes `--data DIR` (default `HOME/data`).
 | "I'll record it later" / nothing about the record | The bracketed record line, now |
 | The same problem with new numbers after a right answer | A system with different structure |
 | The theorem, then "any questions?" | Motivation, then the prerequisite quiz, then what he already knows |
+| A new theorem and a test on it in the same reply | The section, then "what in it is unclear?"; the test after his questions |
 | A paragraph he can paste into his note | Point at the note; the words are his |
 | "Write the summary yourself first" when he asked for one | The summary, then one question on it |

@@ -40,6 +40,7 @@ Tests recur, and cover four kinds. Record each with its `kind`:
 | Find the flaw | `flaw` | Spots the error in a wrong proof or argument |
 | Invent | `invent` | Constructs something new: a counterexample or a variant |
 
+- Open interpretation questions ("in your own words, why does this work / what does it miss?") are `conceptual` tests and belong in every block alongside the others.
 - One solved example never closes a topic. He must also handle a system he hasn't seen (`"unseen_system": true`): different structure, not new numbers.
 - Check every exercise and its answer with code before you set it (see Correctness).
 - **Retest without notice.** When he has been patched and appears to have got it, tell him you will ask again later without notice, and in the topic file set `"retest_without_notice": true`; if `next_due` is null or more than about a week away, set it to within a week. Then do it in a later session (Before teaching, step 1). Record that retest with `"surprise": true`, and set `retest_without_notice` back to `false` afterwards, pass or fail.
