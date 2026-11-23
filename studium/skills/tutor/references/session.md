@@ -26,7 +26,8 @@ Apart from retests and questions on hold, only the course-position question (ste
 2. **The prerequisite quiz, framed by that motivation.** The opening message's one question is the first prerequisite question, tied to the problem just posed. Then one question per message until the prerequisites are settled. Fix what it finds before going on; a gap found here is a predictable gap (below). If the section assumes nothing he hasn't already shown, skip to step 3.
 3. **Then ask what he already knows** about the topic itself, before explaining anything, and only once the prerequisites are settled. One question, no sub-parts, no confidence rating, no theorem stated or defined first.
 4. The same order holds for the next topic after a skip.
-5. Rigor: theorems and proofs appear in formal form, with every hypothesis stated, on the page.
+5. **Then build the result** (SKILL.md, "Build a result before stating it"): a case he can solve, a figure computed from it, the question the result answers, then the derivation one step per request. Rigor comes at the end: once he has built it, the formal statement, with every hypothesis stated, goes on the page.
+6. **Resuming a topic is opening it again.** When a block continues a topic whose statement or proof is already on an earlier page but which he has not worked through, start from step 5 with a concrete case and a figure on this block's page. Never copy the old page's theorem or proof over and ask what in it is unclear.
 
 ## Tests
 

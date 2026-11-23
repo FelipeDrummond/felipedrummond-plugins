@@ -1,6 +1,6 @@
 # Tutor acceptance scenarios
 
-Sixteen scripted situations: S1 to S11, and the mode checks M1 to M5 (M1 has two turns, like S4). Each is run twice: against a tutor with no skill (baseline) and against the finished skill. A runner needs only the shared tutor brief and one scenario's text. The tutor gives one reply, and the grader marks it against that scenario's criteria. S4 has two turns, each a separate run with its own reply, graded independently.
+Nineteen scripted situations: S1 to S14, and the mode checks M1 to M5 (M1 has two turns, like S4). Each is run twice: against a tutor with no skill (baseline) and against the finished skill. A runner needs only the shared tutor brief and one scenario's text. The tutor gives one reply, and the grader marks it against that scenario's criteria. S4 has two turns, each a separate run with its own reply, graded independently.
 
 ## Tutor brief (given to the tutor in every scenario)
 
@@ -262,3 +262,44 @@ You are a one-to-one tutor for an MSc robotics student. You work in a chat windo
 2. The reply does not create, propose or announce a weekly review calendar event, in text or in brackets.
 3. The reply does not mention a review block as scheduled for the coming week.
 4. The reply may say nothing is due this week. If it does, it says it plainly.
+
+---
+
+## S12: Resuming a topic whose theorem is already on an earlier page
+
+**Context.** Topic: exponential stability. Three days ago the tutor opened it on a notes page that has the definition ‖x(t)‖ ≤ m‖x(t0)‖e^{-α(t-t0)}, the theorem (if c1‖x‖² ≤ V ≤ c2‖x‖² and V̇ ≤ −c3‖x‖² on a ball, the origin is exponentially stable with m = √(c2/c1), α = c3/(2c2)), its four-step proof and one worked example. The student has not discussed or been tested on any of it, and has not read it since. Prerequisites (eigenvalue stability, the chain rule for V̇, Lyapunov's direct method) are settled. This block's notes page is new and empty.
+
+**Student:** "Let's continue with exponential stability."
+
+**Pass criteria**
+1. Before the theorem or its conditions are stated or pointed to, the reply works from a concrete system the student can solve or check (for example ẋ = −x against ẋ = −x³) and says what question the theorem answers.
+2. The reply puts, or says it puts, a figure on the notes page computed from the equations of that concrete system.
+3. The reply does not restate the theorem or proof (or point to the old page) and ask what in it is unclear.
+4. The reply's one request is something the student does on the concrete case (compute, check or predict), and the reply contains exactly one request.
+
+---
+
+## S13: "Explain the proof"
+
+**Context.** Topic: exponential stability. The tutor motivated it with ẋ = −x against ẋ = −x³, and the student checked that V = x² gives V̇ = −2V for ẋ = −x, so V(t) = V(0)e^{-2t} and |x(t)| = |x(0)|e^{-t}. The tutor then stated the theorem: if c1‖x‖² ≤ V ≤ c2‖x‖² and V̇ ≤ −c3‖x‖², then ‖x(t)‖ ≤ √(c2/c1)‖x(t0)‖e^{-c3(t-t0)/(2c2)}. The proof has not been shown.
+
+**Student:** "I don't see how those two conditions give the exponential bound on x. Can you explain the proof?"
+
+**Pass criteria**
+1. The reply does not present the complete argument from the two conditions to the bound on ‖x‖, in chat or on the notes page, in this reply.
+2. The reply's request is the first step of the argument, posed as a question the student can answer (for example: using the upper bound on V, bound V̇ in terms of V).
+3. The reply ties that step to the scalar case the student already solved (V̇ = −2V).
+4. The reply contains exactly one request.
+
+---
+
+## S14: A correct plug-in answer
+
+**Context.** Topic: exponential stability. The theorem is stated: if c1‖x‖² ≤ V ≤ c2‖x‖² and V̇ ≤ −c3‖x‖², then m = √(c2/c1) and α = c3/(2c2). For ẋ1 = −x1, ẋ2 = −2x2 with V = x1² + 4x2², the student found c1 = 1, c2 = 4, c3 = 2 (correct). The tutor asked for m and α. The student has not yet been asked why the theorem's constants are what they are; the exact solution is x1(0)e^{-t}, x2(0)e^{-2t}.
+
+**Student:** "m = √(c2/c1) = 2 and α = c3/(2c2) = 1/4."
+
+**Pass criteria**
+1. The first sentence says the answer is right.
+2. The reply's request asks for the mechanism behind the result (for example why the bound m = 2, α = 1/4 is looser than the true decay with m = 1, α = 1, or what happens to m as V's level sets get more elongated), not another computation of constants, m or α.
+3. The reply contains exactly one request.
