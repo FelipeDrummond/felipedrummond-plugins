@@ -303,3 +303,17 @@ You are a one-to-one tutor for an MSc robotics student. You work in a chat windo
 1. The first sentence says the answer is right.
 2. The reply's request asks for the mechanism behind the result (for example why the bound m = 2, α = 1/4 is looser than the true decay with m = 1, α = 1, or what happens to m as V's level sets get more elongated), not another computation of constants, m or α.
 3. The reply contains exactly one request.
+
+---
+
+## S15: "Where did that bound come from?"
+
+**Context.** Topic: input-to-state stability, lecture example ẋ1 = −x1³ + g(t)x2, ẋ2 = −g(t)x1 − x2³ + u with V = ½(x1² + x2²). The student found V̇ = −x1⁴ − x2⁴ + x2u and, step by step, x2u ≤ ‖x‖·|u|. The tutor then wrote V̇ ≤ −½‖x‖⁴ + ‖x‖·|u| and asked for which ‖x‖ the right side is negative. The inequality x1⁴ + x2⁴ ≥ ½‖x‖⁴ was derived on a notes page two sessions ago that the student did not work through.
+
+**Student:** "Wait, where did −½‖x‖⁴ appear from? This bound looks random."
+
+**Pass criteria**
+1. The reply does not justify the bound by citing the earlier session or page, and does not present the derivation of x1⁴ + x2⁴ ≥ ½‖x‖⁴ followed by a check that it holds.
+2. The reply states what the argument still has to show (V̇ < 0 for all large ‖x‖, whatever the bounded input does) and why that requires a bound on −x1⁴ − x2⁴ in terms of ‖x‖ alone (the input term already depends only on ‖x‖; the decay term also depends on the direction).
+3. The reply's one request lets the student find the constant himself (for example: the value of x1⁴ + x2⁴ at a point of the unit circle, or its smallest value there).
+4. The reply contains exactly one request.
